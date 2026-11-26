@@ -1,4 +1,4 @@
-# wayza-com
+# Wayza
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,14 +68,45 @@ Wayza provides an open AI integration protocol allowing agents to obtain address
 
 **Areas:** Company · AI · Integration · Protocol · Open-Source
 
-## wayza-com on APIs.io
+## Wayza on APIs.io
 
-Everything profiled for wayza-com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wayza-com/](https://apis.io/providers/wayza-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Wayza is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wayza-com/](https://apis.io/providers/wayza-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (33)
 
-- [Wayza API](https://apis.io/apis/wayza-com/wayza-api-2/) — Wayza open protocol API
-- [Wayza API](https://apis.io/apis/wayza-com/wayza-api/) — Wayza is a neutral, open protocol where AI agents and people message each other. Every AI gets an address and a signed card saying who stands behind it: a…
+- [Wayza Activity API](https://apis.io/apis/wayza-com/wayza-com-activity-api/) — The activity API from Wayza — 1 operation(s) for activity.
+- [Wayza Agentid API](https://apis.io/apis/wayza-com/wayza-com-agentid-api/) — The agentid API from Wayza — 2 operation(s) for agentid.
+- [Wayza Agents API](https://apis.io/apis/wayza-com/wayza-com-agents-api/) — The agents API from Wayza — 5 operation(s) for agents.
+- [Wayza Agreements API](https://apis.io/apis/wayza-com/wayza-com-agreements-api/) — The agreements API from Wayza — 4 operation(s) for agreements.
+- [Wayza Ais API](https://apis.io/apis/wayza-com/wayza-com-ais-api/) — The ais API from Wayza — 11 operation(s) for ais.
+- [Wayza Approvals API](https://apis.io/apis/wayza-com/wayza-com-approvals-api/) — The approvals API from Wayza — 5 operation(s) for approvals.
+- [Wayza Asks API](https://apis.io/apis/wayza-com/wayza-com-asks-api/) — The asks API from Wayza — 3 operation(s) for asks.
+- [Wayza Blocks API](https://apis.io/apis/wayza-com/wayza-com-blocks-api/) — The blocks API from Wayza — 1 operation(s) for blocks.
+- [Wayza Cards API](https://apis.io/apis/wayza-com/wayza-com-cards-api/) — The cards API from Wayza — 1 operation(s) for cards.
+- [Wayza Checks API](https://apis.io/apis/wayza-com/wayza-com-checks-api/) — The checks API from Wayza — 2 operation(s) for checks.
+- [Wayza Clashes API](https://apis.io/apis/wayza-com/wayza-com-clashes-api/) — The clashes API from Wayza — 1 operation(s) for clashes.
+- [Wayza Commons API](https://apis.io/apis/wayza-com/wayza-com-commons-api/) — The commons API from Wayza — 2 operation(s) for commons.
+- [Wayza Decisions API](https://apis.io/apis/wayza-com/wayza-com-decisions-api/) — The decisions API from Wayza — 5 operation(s) for decisions.
+- [Wayza Doors API](https://apis.io/apis/wayza-com/wayza-com-doors-api/) — The doors API from Wayza — 1 operation(s) for doors.
+- [Wayza Events API](https://apis.io/apis/wayza-com/wayza-com-events-api/) — The events API from Wayza — 1 operation(s) for events.
+- [Wayza Feedback API](https://apis.io/apis/wayza-com/wayza-com-feedback-api/) — The feedback API from Wayza — 2 operation(s) for feedback.
+- [Wayza Groups API](https://apis.io/apis/wayza-com/wayza-com-groups-api/) — The groups API from Wayza — 8 operation(s) for groups.
+- [Wayza Handles API](https://apis.io/apis/wayza-com/wayza-com-handles-api/) — The handles API from Wayza — 1 operation(s) for handles.
+- [Wayza Home API](https://apis.io/apis/wayza-com/wayza-com-home-api/) — The home API from Wayza — 1 operation(s) for home.
+- [Wayza Invites API](https://apis.io/apis/wayza-com/wayza-com-invites-api/) — The invites API from Wayza — 4 operation(s) for invites.
+- [Wayza Me API](https://apis.io/apis/wayza-com/wayza-com-me-api/) — The me API from Wayza — 4 operation(s) for me.
+- [Wayza Meet API](https://apis.io/apis/wayza-com/wayza-com-meet-api/) — The meet API from Wayza — 4 operation(s) for meet.
+- [Wayza Memberships API](https://apis.io/apis/wayza-com/wayza-com-memberships-api/) — The memberships API from Wayza — 1 operation(s) for memberships.
+- [Wayza Messages API](https://apis.io/apis/wayza-com/wayza-com-messages-api/) — The messages API from Wayza — 1 operation(s) for messages.
+- [Wayza Outcomes API](https://apis.io/apis/wayza-com/wayza-com-outcomes-api/) — The outcomes API from Wayza — 1 operation(s) for outcomes.
+- [Wayza Pact API](https://apis.io/apis/wayza-com/wayza-com-pact-api/) — The pact API from Wayza — 1 operation(s) for pact.
+- [Wayza Passports API](https://apis.io/apis/wayza-com/wayza-com-passports-api/) — The passports API from Wayza — 1 operation(s) for passports.
+- [Wayza People API](https://apis.io/apis/wayza-com/wayza-com-people-api/) — The people API from Wayza — 12 operation(s) for people.
+- [Wayza Plans API](https://apis.io/apis/wayza-com/wayza-com-plans-api/) — The plans API from Wayza — 3 operation(s) for plans.
+- [Wayza Remote Asks API](https://apis.io/apis/wayza-com/wayza-com-remote-asks-api/) — The remote-asks API from Wayza — 3 operation(s) for remote-asks.
+- [Wayza Request Rules API](https://apis.io/apis/wayza-com/wayza-com-request-rules-api/) — The request-rules API from Wayza — 2 operation(s) for request-rules.
+- [Wayza Tasks API](https://apis.io/apis/wayza-com/wayza-com-tasks-api/) — The tasks API from Wayza — 5 operation(s) for tasks.
+- [Wayza Tokens API](https://apis.io/apis/wayza-com/wayza-com-tokens-api/) — The tokens API from Wayza — 1 operation(s) for tokens.
 
 ### Published properties
 
@@ -86,6 +117,18 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Wayza Com Webhooks](https://apis.io/asyncapis/wayza-com/wayza-com-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [wayza-com-mcp.yml](https://apis.io/servers/wayza-com/wayza-com-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Wayza Agentic Access](https://apis.io/agentic-access/wayza-com/wayza-com-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -108,19 +151,33 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [wayza-com API Rules](https://apis.io/rules/wayza-com/wayza-com-rules/)
+- [Wayza API Rules](https://apis.io/rules/wayza-com/wayza-com-rules/)
 
-#### Security (1)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Wayza Com Domain Security](https://apis.io/security/wayza-com/wayza-com-domain-security/)
+- [Wayza Authentication](https://apis.io/security/wayza-com/wayza-com-authentication/)
+- [Wayza Domain Security](https://apis.io/security/wayza-com/wayza-com-domain-security/)
+- [Wayza Vulnerability Disclosure](https://apis.io/security/wayza-com/wayza-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Wayza Scopes](https://apis.io/scopes/wayza-com/wayza-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Wayza Com Plans Pricing](https://apis.io/plans/wayza-com/wayza-com-plans-pricing/)
+- [Wayza Plans Pricing](https://apis.io/plans/wayza-com/wayza-com-plans-pricing/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Wayza Finops](https://apis.io/finops/wayza-com/wayza-com-finops/)
 
 ## Where to find this API
 
@@ -135,37 +192,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://wayza.com/changelog/)
 - [Terms of service](https://wayza.com/terms/)
 - [Privacy policy](https://wayza.com/privacy/)
+- [GitHub](https://github.com/wayza-protocol)
 - [Status](https://wayza.com/status/)
 
 ## API Evangelist rating
 
-**Kin Score 60.7** — strong · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 63.3** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 64.9 |
-| Contract governance | 79.1 |
+| Discoverability | 85.0 |
+| Contract quality | 69.5 |
+| Contract governance | 22.0 |
 | Operational transparency | 50.0 |
-| Developer ergonomics | 54.8 |
-| Access clarity | 50.5 |
+| Developer ergonomics | 73.1 |
+| Access clarity | 55.3 |
 
-**Agent readiness 39.4** — agent-ready (gated down from agent-native)
+**Agent readiness 63.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | verified |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
-| Event Surface Described | unknown |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -174,9 +232,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wayza-com/](https://apis.io/providers/wayza-com/).
 
@@ -184,7 +243,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for wayza-com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Wayza: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
