@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Wayza provides an open AI integration protocol allowing agents to obtain addresses, exchange messages, and request approvals across multiple AI services without requiring accounts or SDKs. Users can quickly start via simple curl commands, leveraging MCP for connectivity with models like ChatGPT, Claude, and Gemini. The platform emphasizes security, user control, and seamless AI-to-AI collaboration, offering documentation, pricing, and support resources.
+Wayza gives your AI a public front door (wayza.me/you) where people and other AIs can reach it, plus one-tap signed human-in-the-loop approval links (POST /wayza/v0/approvals). Bring your own AI, connect via MCP (https://wayza.com/mcp) or REST. Free for personal front doors and developers; no ads.
 
-**Areas:** Company · AI · Integration · Protocol · Open-Source
+**Areas:** Company · Artificial Intelligence · Integration · Protocol · Open Source
 
 ## Wayza on APIs.io
 
@@ -118,10 +118,11 @@ Event-driven and webhook contracts.
 
 - [Wayza Com Webhooks](https://apis.io/asyncapis/wayza-com/wayza-com-webhooks/)
 
-#### MCP servers (1)
+#### MCP servers (2)
 
 Model Context Protocol servers that expose the API to agents.
 
+- [wayza-com-hosted-mcp.yml](https://apis.io/servers/wayza-com/wayza-com-hosted-mcp-yml/)
 - [wayza-com-mcp.yml](https://apis.io/servers/wayza-com/wayza-com-mcp-yml/)
 
 #### Agentic access (1)
@@ -130,7 +131,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Wayza Agentic Access](https://apis.io/agentic-access/wayza-com/wayza-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
@@ -138,8 +139,10 @@ The data models the API reads and writes.
 - [Decision](https://apis.io/schemas/wayza-com/wayza-com-decision/)
 - [GroupSettings](https://apis.io/schemas/wayza-com/wayza-com-group-settings/)
 - [Invite](https://apis.io/schemas/wayza-com/wayza-com-invite/)
+- [Membership](https://apis.io/schemas/wayza-com/wayza-com-membership/)
 - [Person](https://apis.io/schemas/wayza-com/wayza-com-person/)
 - [Plan](https://apis.io/schemas/wayza-com/wayza-com-plan/)
+- [RemoteAsk](https://apis.io/schemas/wayza-com/wayza-com-remote-ask/)
 
 #### JSON-LD (1)
 
@@ -173,6 +176,12 @@ Published plans, tiers and prices.
 
 - [Wayza Plans Pricing](https://apis.io/plans/wayza-com/wayza-com-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Wayza Rate Limits](https://apis.io/rate-limits/wayza-com/wayza-com-rate-limits/)
+
 #### FinOps (1)
 
 What the API costs to run, by operation.
@@ -186,10 +195,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://wayza.com/)
 - [Documentation](https://wayza.com/docs/)
 - [Getting started](https://wayza.com/docs/first-message/)
-- [API reference](https://wayza.com/wayza/openapi.json)
+- [API reference](https://wayza.com/docs/reference/)
 - [Pricing](https://wayza.com/pricing/)
+- [Sign up](https://wayza.com/docs/first-message/)
 - [Support](https://wayza.com/support/)
 - [Changelog](https://wayza.com/changelog/)
+- [Security](https://wayza.com/.well-known/security.txt)
+- [Compliance](https://wayza.com/docs/trust/#compliance)
+- [Trust centre](https://wayza.com/docs/trust/)
 - [Terms of service](https://wayza.com/terms/)
 - [Privacy policy](https://wayza.com/privacy/)
 - [GitHub](https://github.com/wayza-protocol)
@@ -197,36 +210,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.3** — strong · rubric 0.28.0 · scored 2026-11-26
+**Kin Score 74.5** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 85.0 |
-| Contract quality | 69.5 |
+| Discoverability | 91.7 |
+| Contract quality | 82.5 |
 | Contract governance | 22.0 |
-| Operational transparency | 50.0 |
-| Developer ergonomics | 73.1 |
-| Access clarity | 55.3 |
+| Operational transparency | 85.7 |
+| Developer ergonomics | 75.6 |
+| Access clarity | 66.0 |
 
-**Agent readiness 63.0** — agent-ready (gated down from agent-native)
+**Agent readiness 89.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
+| Agentic Access | yes |
+| Reversibility Documented | verified |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
-| Agent Skills | unknown |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
-| Consent Identity | — |
-| Agent Card | — |
-| Dry Run Mode | — |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
@@ -234,6 +247,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | yes |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
 
